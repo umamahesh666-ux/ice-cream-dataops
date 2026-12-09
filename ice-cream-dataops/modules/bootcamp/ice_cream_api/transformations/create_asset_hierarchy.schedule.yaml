@@ -1,0 +1,4 @@
+externalId: create_asset_hierarchy
+interval: {{ scheduleHourly }}
+isPaused: {{ pause_transformations }}
+
